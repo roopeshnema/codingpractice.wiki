@@ -3,11 +3,11 @@ Welcome to the codingpractice wiki!
 
 Solutions : 
  # A. Datastructure : Tree
-    1. Inorder traversal :  Recursive version.
-    2. Inorder traversal :  Non-Recursive version.
-    3. Preorder traversal : Recursive version.
-    4. Preorder traversal : Non-Recursive version. 
-    5. Postorder traversal : Recursive version.
+    1. Inorder traversal (Recursive version).
+    2. Inorder traversal (Non-Recursive version).
+    3. Preorder traversal (Recursive version).
+    4. Preorder traversal (Non-Recursive version). 
+    5. Postorder traversal (Recursive version).
     6. Level order traversal.
     7. Find max element in BST (With Recursion).
     8. Find max element in BST (Without Recursion).
